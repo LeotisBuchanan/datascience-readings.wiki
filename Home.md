@@ -1,4 +1,4 @@
-Welcome to the datascience-readings wiki!
+things to read
 
 
-https://github.com/lmcinnes/hdbscan/blob/master/notebooks/Comparing%20Clustering%20Algorithms.ipynb
+1. https://github.com/lmcinnes/hdbscan/blob/master/notebooks/Comparing%20Clustering%20Algorithms.ipynb
